@@ -102,6 +102,11 @@ msgstr "(no text)"
 msgid "(quoted post)"
 msgstr "(quoted post)"
 
+#. placeholder {0}: poll.totalVotes
+#: src/features/polls/PollCard.tsx:152
+msgid "{0, plural, one {{formattedVotes} vote} other {{formattedVotes} votes}}"
+msgstr "{0, plural, one {{formattedVotes} vote} other {{formattedVotes} votes}}"
+
 #. placeholder {0}: labels.length
 #: src/components/moderation/LabelsOnMe.tsx:57
 msgid "{0, plural, one {# account label} other {# account labels}}"
@@ -439,6 +444,12 @@ msgstr "{0}, "
 msgid "{0}, {1} and {memberCount, plural, one {# other} other {# others}} added to chat"
 msgstr "{0}, {1} and {memberCount, plural, one {# other} other {# others}} added to chat"
 
+#. Poll option and its share of the votes, e.g. “Dogs, 42%”
+#. placeholder {0}: option.text
+#: src/features/polls/PollCard.tsx:94
+msgid "{0}, {percentLabel}"
+msgstr "{0}, {percentLabel}"
+
 #. placeholder {0}: feed.displayName
 #. placeholder {1}: sanitizeHandle(feed.creatorHandle, '@')
 #. placeholder {2}: feed.likeCount || 0
@@ -676,7 +687,7 @@ msgid "{count, plural, one {# unread item} other {# unread items}}"
 msgstr ""
 
 #. Post view count.
-#: src/screens/PostThread/components/PostViewCount.tsx:45
+#: src/screens/PostThread/components/PostViewCount.tsx:81
 msgid "{count, plural, one {# view} other {# views}}"
 msgstr "{count, plural, one {# view} other {# views}}"
 
@@ -711,6 +722,10 @@ msgstr "{count, plural, other {#+ requests to join}}"
 #: src/components/dms/DateDivider.tsx:61
 msgid "{date} at {time}"
 msgstr "{date} at {time}"
+
+#: src/features/polls/PollCard.tsx:191
+msgid "{daysLeft, plural, one {# day left} other {# days left}}"
+msgstr "{daysLeft, plural, one {# day left} other {# days left}}"
 
 #: src/features/editPost/EditPostMenuItem.tsx:66
 msgid "{daysLeft, plural, one {You can edit posts in # day} other {You can edit posts in # days}}"
@@ -795,6 +810,10 @@ msgstr ""
 #: src/screens/ModerationInbox/components/hooks/useActionedSubjectLabels.ts:84
 msgid "{hours, plural, one {# hour} other {# hours}}"
 msgstr ""
+
+#: src/features/polls/PollCard.tsx:194
+msgid "{hoursLeft, plural, one {# hour left} other {# hours left}}"
+msgstr "{hoursLeft, plural, one {# hour left} other {# hours left}}"
 
 #. Badge indicating post count in a thread, e.g., the 3rd post of 5 total is '3/5'
 #: src/screens/PostThread/components/ThreadItemPostNumber.tsx:145
@@ -1317,7 +1336,7 @@ msgstr ""
 
 #. Post view count. The number is bold and may use compact notation, such as 1.8K.
 #. placeholder {0}: formatCount(count)
-#: src/screens/PostThread/components/PostViewCount.tsx:60
+#: src/screens/PostThread/components/PostViewCount.tsx:91
 msgid "<0>{0}</0> {count, plural, one {view} other {views}}"
 msgstr "<0>{0}</0> {count, plural, one {view} other {views}}"
 
@@ -2285,6 +2304,10 @@ msgstr ""
 msgid "An error occurred. {0}"
 msgstr ""
 
+#: src/screens/PostThread/components/PostViewCount.tsx:108
+msgid "An estimate of how many times people saw your post on Bluesky. No one else can see this number."
+msgstr "An estimate of how many times people saw your post on Bluesky. No one else can see this number."
+
 #: src/components/contacts/components/HeroImage.tsx:28
 #: src/components/dialogs/nuxs/FindContactsAnnouncement.tsx:79
 msgid "An illustration depicting user avatars flowing from a contact book into the Bluesky app"
@@ -2754,8 +2777,8 @@ msgstr "Automation label"
 msgid "Automation Label"
 msgstr "Automation Label"
 
-#: src/screens/Settings/ContentAndMediaSettings.tsx:118
-#: src/screens/Settings/ContentAndMediaSettings.tsx:124
+#: src/screens/Settings/ContentAndMediaSettings.tsx:167
+#: src/screens/Settings/ContentAndMediaSettings.tsx:173
 msgid "Autoplay videos and GIFs"
 msgstr ""
 
@@ -4005,6 +4028,16 @@ msgstr ""
 msgid "Close menu"
 msgstr ""
 
+#: src/features/polls/PollCard.tsx:162
+#: src/features/polls/PollCard.tsx:169
+#: src/features/polls/PollCard.tsx:179
+msgid "Close poll"
+msgstr "Close poll"
+
+#: src/features/polls/PollCard.tsx:177
+msgid "Close poll?"
+msgstr "Close poll?"
+
 #: src/features/inviteFriends/InviteScannerScreen.tsx:171
 msgid "Close scanner"
 msgstr "Close scanner"
@@ -4190,10 +4223,8 @@ msgstr ""
 msgid "Content"
 msgstr "Content"
 
-#: src/screens/Settings/ContentAndMediaSettings.tsx:53
-msgid "Content & Media"
-msgstr ""
-
+#: src/screens/PostThread/components/PostViewCount.tsx:118
+#: src/screens/Settings/ContentAndMediaSettings.tsx:82
 #: src/screens/Settings/Settings.tsx:227
 #: src/screens/Settings/Settings.tsx:230
 msgid "Content and media"
@@ -5785,13 +5816,13 @@ msgstr ""
 msgid "Enable this source only"
 msgstr ""
 
-#: src/screens/Settings/ContentAndMediaSettings.tsx:134
-#: src/screens/Settings/ContentAndMediaSettings.tsx:148
+#: src/screens/Settings/ContentAndMediaSettings.tsx:183
+#: src/screens/Settings/ContentAndMediaSettings.tsx:197
 msgid "Enable trending topics"
 msgstr ""
 
-#: src/screens/Settings/ContentAndMediaSettings.tsx:155
-#: src/screens/Settings/ContentAndMediaSettings.tsx:169
+#: src/screens/Settings/ContentAndMediaSettings.tsx:204
+#: src/screens/Settings/ContentAndMediaSettings.tsx:218
 msgid "Enable trending videos in your Discover feed"
 msgstr ""
 
@@ -5815,6 +5846,10 @@ msgstr ""
 #: src/screens/Atmosphere/activity/components/LivestreamCard.tsx:170
 msgid "ENDED"
 msgstr "ENDED"
+
+#: src/features/polls/PollCard.tsx:163
+msgid "Ends voting now and shows the final results"
+msgstr "Ends voting now and shows the final results"
 
 #: src/view/com/composer/videos/SubtitleDialog.tsx:182
 msgid "Ensure you have selected a language for each caption file."
@@ -6086,8 +6121,8 @@ msgstr ""
 msgid "Export my profile data"
 msgstr "Export my profile data"
 
-#: src/screens/Settings/ContentAndMediaSettings.tsx:86
-#: src/screens/Settings/ContentAndMediaSettings.tsx:89
+#: src/screens/Settings/ContentAndMediaSettings.tsx:115
+#: src/screens/Settings/ContentAndMediaSettings.tsx:118
 msgid "External media"
 msgstr ""
 
@@ -6629,6 +6664,10 @@ msgctxt "search"
 msgid "Filters"
 msgstr "Filters"
 
+#: src/features/polls/PollCard.tsx:157
+msgid "Final results"
+msgstr "Final results"
+
 #: src/screens/Onboarding/StepFinished/index.tsx:341
 msgid "Finalizing"
 msgstr ""
@@ -6914,8 +6953,8 @@ msgstr ""
 msgid "Following {name}"
 msgstr "Following {name}"
 
-#: src/screens/Settings/ContentAndMediaSettings.tsx:78
-#: src/screens/Settings/ContentAndMediaSettings.tsx:81
+#: src/screens/Settings/ContentAndMediaSettings.tsx:107
+#: src/screens/Settings/ContentAndMediaSettings.tsx:110
 msgid "Following feed preferences"
 msgstr ""
 
@@ -7341,6 +7380,8 @@ msgstr ""
 #: src/components/atmosphere/Dialogs/AboutAtmosphereDialog.tsx:86
 #: src/components/dialogs/nuxs/GroupChatsAnnouncement.tsx:115
 #: src/components/dialogs/nuxs/GroupChatsAnnouncement.tsx:120
+#: src/screens/PostThread/components/PostViewCount.tsx:144
+#: src/screens/PostThread/components/PostViewCount.tsx:149
 #: src/screens/Profile/components/GermButton.tsx:293
 #: src/screens/Profile/components/GermButton.tsx:298
 msgid "Got it"
@@ -7807,6 +7848,10 @@ msgstr ""
 #: src/screens/Settings/components/ChangeHandleDialog.tsx:274
 msgid "If you have your own domain, you can use that as your handle. This lets you self-verify your identity. <0>Learn more here.</0>"
 msgstr ""
+
+#: src/screens/PostThread/components/PostViewCount.tsx:113
+msgid "If you like, you can disable view counts below. You can re-enable them at any time from your <0>Content and media</0> settings."
+msgstr "If you like, you can disable view counts below. You can re-enable them at any time from your <0>Content and media</0> settings."
 
 #: src/components/dialogs/EmailDialog/screens/Verify.tsx:282
 msgid "If you need to update your email, <0>click here</0>."
@@ -8552,6 +8597,10 @@ msgstr "Left group chat."
 msgid "left to go."
 msgstr ""
 
+#: src/features/polls/PollCard.tsx:196
+msgid "Less than an hour left"
+msgstr "Less than an hour left"
+
 #: src/components/StarterPack/ProfileStarterPacks.tsx:352
 msgid "Let me choose"
 msgstr ""
@@ -9068,8 +9117,8 @@ msgstr "Make the panel wide"
 msgid "Make wide"
 msgstr "Make wide"
 
-#: src/screens/Settings/ContentAndMediaSettings.tsx:62
-#: src/screens/Settings/ContentAndMediaSettings.tsx:65
+#: src/screens/Settings/ContentAndMediaSettings.tsx:91
+#: src/screens/Settings/ContentAndMediaSettings.tsx:94
 msgid "Manage saved feeds"
 msgstr ""
 
@@ -10012,6 +10061,10 @@ msgstr ""
 #: src/screens/Messages/components/ChatLocked.tsx:84
 msgid "No one can send messages"
 msgstr "No one can send messages"
+
+#: src/features/polls/PollCard.tsx:178
+msgid "No one will be able to vote once it’s closed. Everyone will be able to see the final results."
+msgstr "No one will be able to vote once it’s closed. Everyone will be able to see the final results."
 
 #: src/screens/Search/components/AdvancedSearchDialog/RepliesDropdown.tsx:22
 #: src/screens/Search/components/AdvancedSearchDialog/RepliesDropdown.tsx:27
@@ -11376,6 +11429,10 @@ msgstr ""
 msgid "Politics"
 msgstr ""
 
+#: src/features/polls/PollCard.tsx:75
+msgid "Poll options"
+msgstr "Poll options"
+
 #. Recommendation reason: this content is popular across the Atmosphere, the ecosystem of apps built on the AT Protocol.
 #: src/screens/Atmosphere/ActivityTab/RecommendedEyebrow.tsx:110
 msgid "Popular in the Atmosphere"
@@ -11550,6 +11607,10 @@ msgstr "Post unavailable"
 msgctxt "toast"
 msgid "Post unpinned"
 msgstr ""
+
+#: src/screens/PostThread/components/PostViewCount.tsx:105
+msgid "Post view count"
+msgstr "Post view count"
 
 #. Name for a feature flag
 #: src/analytics/features/index.ts:148
@@ -13333,6 +13394,13 @@ msgstr ""
 msgid "See this guide"
 msgstr ""
 
+#: src/screens/PostThread/components/PostViewCount.tsx:130
+#: src/screens/PostThread/components/PostViewCount.tsx:136
+#: src/screens/Settings/ContentAndMediaSettings.tsx:135
+#: src/screens/Settings/ContentAndMediaSettings.tsx:142
+msgid "See view counts on your posts"
+msgstr "See view counts on your posts"
+
 #: src/components/Post/Embed/VideoEmbed/VideoEmbedInner/web-controls/Scrubber.tsx:196
 msgid "Seek slider. Use the arrow keys to seek forwards and backwards, and space to play/pause"
 msgstr ""
@@ -14053,7 +14121,7 @@ msgstr "Shows {0} apps"
 msgid "Shows {0} notifications"
 msgstr "Shows {0} notifications"
 
-#: src/screens/PostThread/components/PostViewCount.tsx:49
+#: src/screens/PostThread/components/PostViewCount.tsx:85
 msgid "Shows how view counts work"
 msgstr "Shows how view counts work"
 
@@ -15314,6 +15382,11 @@ msgstr ""
 msgid "There was an issue removing this feed. Please check your internet connection and try again."
 msgstr ""
 
+#: src/screens/PostThread/components/PostViewCount.tsx:47
+#: src/screens/Settings/ContentAndMediaSettings.tsx:57
+msgid "There was an issue saving your preference. Please try again."
+msgstr "There was an issue saving your preference. Please try again."
+
 #: src/screens/CustomFeed/components/CustomFeedHeader.tsx:145
 #: src/view/com/posts/FeedShutdownMsg.tsx:53
 #: src/view/com/posts/FeedShutdownMsg.tsx:74
@@ -15818,10 +15891,6 @@ msgstr "This video can’t be played on your device. Your browser or system may 
 msgid "This video can’t be previewed in your browser. It will still be uploaded."
 msgstr "This video can’t be previewed in your browser. It will still be uploaded."
 
-#: src/screens/PostThread/components/PostViewCount.tsx:22
-msgid "This view count estimates how often your post was seen in Bluesky’s apps. Only you can see this number."
-msgstr "This view count estimates how often your post was seen in Bluesky’s apps. Only you can see this number."
-
 #: src/components/dialogs/lists/CreateListFromStarterPackDialog.tsx:155
 msgid "This will create a new list with the same name, description, and members as this Starter Pack."
 msgstr "This will create a new list with the same name, description, and members as this Starter Pack."
@@ -15849,8 +15918,8 @@ msgstr ""
 msgid "Thread options"
 msgstr ""
 
-#: src/screens/Settings/ContentAndMediaSettings.tsx:70
-#: src/screens/Settings/ContentAndMediaSettings.tsx:73
+#: src/screens/Settings/ContentAndMediaSettings.tsx:99
+#: src/screens/Settings/ContentAndMediaSettings.tsx:102
 msgid "Thread preferences"
 msgstr ""
 
@@ -16577,8 +16646,8 @@ msgstr ""
 msgid "Use in-app browser"
 msgstr ""
 
-#: src/screens/Settings/ContentAndMediaSettings.tsx:104
-#: src/screens/Settings/ContentAndMediaSettings.tsx:110
+#: src/screens/Settings/ContentAndMediaSettings.tsx:153
+#: src/screens/Settings/ContentAndMediaSettings.tsx:159
 msgid "Use in-app browser to open links"
 msgstr ""
 
@@ -17209,6 +17278,11 @@ msgstr "Visit the {title} website"
 #: src/components/Post/Embed/VideoEmbed/VideoEmbedInner/web-controls/VolumeControl.tsx:80
 msgid "Volume"
 msgstr ""
+
+#. placeholder {0}: option.text
+#: src/features/polls/PollCard.tsx:93
+msgid "Vote for {0}"
+msgstr "Vote for {0}"
 
 #: src/components/moderation/LabelPreference.tsx:142
 #: src/lib/moderation/useLabelBehaviorDescription.ts:20
@@ -18533,8 +18607,8 @@ msgstr "Your hosting provider is detected automatically from the username you en
 
 #: src/Navigation.tsx:555
 #: src/screens/Search/modules/ExploreInterestsCard.tsx:62
-#: src/screens/Settings/ContentAndMediaSettings.tsx:94
-#: src/screens/Settings/ContentAndMediaSettings.tsx:97
+#: src/screens/Settings/ContentAndMediaSettings.tsx:123
+#: src/screens/Settings/ContentAndMediaSettings.tsx:126
 #: src/screens/Settings/InterestsSettings.tsx:51
 msgid "Your interests"
 msgstr ""
