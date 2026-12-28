@@ -58,9 +58,24 @@ export type Device = {
   trendingBetaEnabled: boolean
   devMode: boolean
   demoMode: boolean
+  /**
+   * Developer option: open the compat composer, built on the new composer
+   * engine (`#/features/composer/compat-ui`), instead of the legacy one.
+   */
+  compatComposerEnabled?: boolean
   activitySubscriptionsNudged?: boolean
   threadgateNudged?: boolean
   inviteFriendsFollowersPromoDismissed?: boolean
+  /**
+   * When the logged-out "get the app" QR card was last dismissed (ms since
+   * epoch). The card stays hidden for a while after this.
+   */
+  appQrCardDismissedAt?: number
+  /**
+   * Whether `appQrCard:install` was already logged for this install, so it's
+   * only sent once (Android).
+   */
+  appQrCardInstallLogged?: boolean
   /**
    * Whether the trending topics widget was installed the last time we checked,
    * so `trendingWidget:installed` and `trendingWidget:uninstalled` are only
@@ -84,9 +99,16 @@ export type Device = {
   [PolicyUpdate202508]?: boolean
 }
 
+export type RecentSearch = {
+  type: 'term' | 'profile' | 'topic'
+  value: string
+}
+
 export type Account = {
+  searchHistory?: RecentSearch[]
   searchTermHistory?: string[]
   searchAccountHistory?: string[]
+  recentPostTopics?: string[]
 
   /**
    * The ISO date string of when this account's birthdate was last updated on
